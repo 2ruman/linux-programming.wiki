@@ -1,4 +1,4 @@
-# Troubleshooting for Ubuntu
+# Troubleshooting
 
 ## Black screen after suspend
 
