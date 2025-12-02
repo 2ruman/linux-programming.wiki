@@ -14,22 +14,21 @@ x11
 
 ### Disable wayland
 
-###### Open GDM(GNOME Display Manager)
-
-```bash
-$ sudo vi /etc/gdm3/custom.conf
-```
-
-###### Find the line below:
-```bash
-#WaylandEnable=false
-```
-
-###### Uncomment and Save as:
-```bash
-WaylandEnable=false
-```
-###### Reboot
+> Open GDM(GNOME Display Manager)
+> ```bash
+> $ sudo vi /etc/gdm3/custom.conf
+> ```
+> 
+> Find the line below:
+> ```bash
+> #WaylandEnable=false
+> ```
+> 
+> Uncomment the line and Save as:
+> ```bash
+> WaylandEnable=false
+> ```
+> Reboot
 
 <br>
 
