@@ -1,3 +1,38 @@
+# Common
+
+## Revert to X11 form wayland
+
+### How to Check if the Current Session is using wayland
+
+```bash
+$ echo $XDG_SESSION_TYPE
+
+# The result would one of the two:
+wayland
+x11
+```
+
+### Disable wayland
+
+###### Open GDM(GNOME Display Manager)
+
+```bash
+$ sudo vi /etc/gdm3/custom.conf
+```
+
+###### Find the line below:
+```bash
+#WaylandEnable=false
+```
+
+###### Uncomment and Save as:
+```bash
+WaylandEnable=false
+```
+###### Reboot
+
+<br>
+
 # Troubleshooting
 
 ## Black screen after suspend
